@@ -1,0 +1,5 @@
+Fare Outliers and Extremes: The box plot highlights severe wealth disparity among passengers; while the median ticket fare is under $15, extreme outliers exist with top-tier ticket prices soaring above $500.
+Age Distribution and Missing Data: The passenger age distribution leans heavily toward young adults, peaking between 20 and 30 years old, with over 170 missing age values that required imputation during data cleaning.
+Class Demographics (value_counts): A breakdown of passenger frequencies reveals that Third Class was overwhelmingly the most populated, containing more passengers than First and Second Classes combined.
+Survival Disparity by Class (groupby): Passengers who paid higher average fares in First Class had significantly higher survival rates compared to those in Third Class, establishing a direct link between ticket price and survival outcome.
+Age vs. Fare Correlation: The scatter plot shows no strong linear relationship between age and fare; however, the absolute highest fares ($500+) were purchased exclusively by adults aged 35 to 60, all of whom survived.
